@@ -1,0 +1,33 @@
+# Dissertation submitted separately
+/Research_Essay/
+
+# Archived and generated outputs
+/output/
+/output.zip
+/results/
+/Code/results/
+/process/
+/data/clean_splits/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary working files
+/tmp/
+tmp_*
+/audio_*.txt
+/inspect_video.py
+/terminology_focus.sh
+
+# Local backups and Windows metadata
+*.bak
+*.orig
+*:Zone.Identifier
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

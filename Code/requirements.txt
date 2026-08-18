@@ -1,0 +1,9 @@
+# Versions used for the reported runs are shown as compatible release ranges.
+numpy>=1.26,<2
+Pillow>=12.0,<13
+scikit-learn>=1.7,<1.8
+scipy>=1.16,<1.17
+matplotlib>=3.10,<3.11
+torch>=2.7,<2.8
+torchvision>=0.22,<0.23
+pytest>=8,<9
